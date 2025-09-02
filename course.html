@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course — Full‑Stack with Node & React</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="brand"><span class="dot"></span> NovaLearn <span class="badge">Course</span></div>
+      <div class="cta"><a class="btn secondary" href="index.html">← Back to Catalog</a></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="cover"><h1>Full‑Stack Web Dev — Node.js + React</h1></div>
+      <div class="card" style="padding:16px">
+        <div class="price">₹19,999</div>
+        <div class="notice">EMI available · 7‑day refund · Certificate of Completion</div>
+        <div class="kpis">
+          <div class="kpi"><b>Duration:</b><br> 16 weeks · 120+ hrs</div>
+          <div class="kpi"><b>Projects:</b><br> 6 capstones</div>
+          <div class="kpi"><b>Format:</b><br> Live + Self‑paced</div>
+        </div>
+        <div class="cta">
+          <button class="btn">Enroll Now</button>
+          <button class="btn secondary">Download Syllabus</button>
+          <button class="wish" onclick="toggleWishCourse()">♡ Wishlist</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>What you’ll learn</h3>
+      <div class="list">
+        <div class="row"><div>Modern JS, TS, and ESNext</div><div class="badge">Weeks 1‑2</div></div>
+        <div class="row"><div>Backend with Node.js, Express, Auth, SQL/NoSQL</div><div class="badge">Weeks 3‑7</div></div>
+        <div class="row"><div>Frontend with React, Router, Hooks</div><div class="badge">Weeks 8‑12</div></div>
+        <div class="row"><div>DevOps basics: Docker, CI, Cloud</div><div class="badge">Weeks 13‑14</div></div>
+        <div class="row"><div>Capstones + Interview Prep</div><div class="badge">Weeks 15‑16</div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Syllabus (Accordion)</h3>
+      <div id="syllabus"></div>
+    </section>
+
+    <section class="section">
+      <h3>Specs</h3>
+      <div class="list">
+        <div class="row"><div>Prerequisites</div><div>Basic JS and HTML</div></div>
+        <div class="row"><div>Support</div><div>1:1 mentor · Slack community</div></div>
+        <div class="row"><div>Certificate</div><div>Shareable on LinkedIn</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div style="text-align:center;color:var(--muted)">© 2025 NovaLearn</div></footer>
+
+  <script>
+    // Simple accordion render
+    const outline = [
+      {w:'Week 1',t:'JavaScript Deep‑dive, Async, Modules'},
+      {w:'Week 2',t:'TypeScript Fundamentals'},
+      {w:'Weeks 3‑4',t:'Express, REST, Auth, Testing'},
+      {w:'Week 5',t:'Databases: Postgres + MongoDB'},
+      {w:'Week 6',t:'Caching, Queues, Scaling'},
+      {w:'Weeks 8‑10',t:'React Core, State, Router'},
+      {w:'Week 11',t:'Forms, Accessibility, Perf'},
+      {w:'Week 12',t:'Design Systems & Testing'},
+      {w:'Weeks 13‑14',t:'Docker, CI, Cloud Deploy'},
+      {w:'Weeks 15‑16',t:'Capstone + Mock Interviews'}
+    ];
+    const wrap = document.getElementById('syllabus');
+    outline.forEach((o,i)=>{
+      const d = document.createElement('details');
+      const s = document.createElement('summary');
+      s.textContent = o.w + ' — ' + o.t;
+      d.appendChild(s);
+      const p = document.createElement('div');
+      p.style.padding='8px 2px';
+      p.innerHTML = '<ul><li>Hands‑on labs</li><li>Quizzes</li><li>Mini‑project</li></ul>';
+      d.appendChild(p);
+      if(i<2) d.open = true;
+      wrap.appendChild(d);
+    });
+    function toggleWishCourse(){
+      alert('Added course to wishlist (demo).');
+    }
+  </script>
+</body>
+</html>

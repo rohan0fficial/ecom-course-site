@@ -1,0 +1,53 @@
+
+:root{
+  --bg:#0b1020; --panel:#121936; --card:#0f1430; --muted:#7e8bb6; --text:#e6ecff; --brand:#7c9cff; --brand-2:#55e6c1;
+  --border:rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg),#0e1533 65%, #0a0f27); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+a{color:inherit;text-decoration:none}
+.container{max-width:1200px;margin:0 auto;padding:24px}
+.header{position:sticky;top:0;background:rgba(10,15,39,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:20}
+.header-inner{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px}
+.brand .dot{width:10px;height:10px;background:conic-gradient(from 0deg,var(--brand),var(--brand-2));border-radius:50%;box-shadow:0 0 12px var(--brand)}
+.search{flex:1;display:flex;gap:10px;max-width:600px;margin:0 16px}
+.input{flex:1;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;color:var(--text);outline:none}
+.btn{background:var(--brand);color:#0a0f27;border:none;padding:12px 14px;border-radius:12px;font-weight:700;cursor:pointer}
+.btn.secondary{background:#1a224a;color:var(--text);border:1px solid var(--border)}
+.badge{font-size:12px;padding:6px 10px;background:#101739;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:24px}
+@media (max-width:900px){.grid{grid-template-columns:1fr} .sidebar{order:2}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.sidebar{padding:16px;position:sticky;top:84px;height:max-content}
+.sidebar h3{margin:4px 0 12px 0}
+.checkbox{display:flex;align-items:center;gap:10px;margin:8px 0;color:var(--muted)}
+.range{width:100%}
+.toolbar{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:12px}
+.catalog{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1100px){.catalog{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:800px){.catalog{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.catalog{grid-template-columns:1fr}}
+.product{overflow:hidden;transition:transform .15s ease}
+.product:hover{transform:translateY(-2px)}
+.product .thumb{aspect-ratio:4/3;background:radial-gradient(120% 100% at 20% 0%, #1d2a66, #0f1430);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--border)}
+.product .thumb span{font-weight:800;font-size:22px;opacity:.9}
+.product .body{padding:12px}
+.product .title{font-weight:700;margin:2px 0 6px 0}
+.product .meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px;margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+footer{margin:32px 0 16px 0;display:flex;justify-content:center;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;margin-top:16px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hero .cover{aspect-ratio:16/10;background:radial-gradient(120% 100% at 20% 0%, #1d2a66, #0f1430);border-radius:16px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center}
+.hero .cover h1{font-size:36px;letter-spacing:.3px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.kpi{padding:14px;border-radius:12px;background:#10173a;border:1px solid var(--border)}
+.section{margin-top:20px;padding:16px;border-radius:16px;background:var(--panel);border:1px solid var(--border)}
+.section h3{margin:0 0 10px 0}
+.list{display:grid;gap:10px}
+.row{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed var(--border);padding:10px 0}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.price{font-size:28px;font-weight:900}
+.notice{font-size:13px;color:var(--muted)}
+.wish{background:transparent;border:1px solid var(--border);padding:8px 10px;border-radius:10px;color:var(--text);cursor:pointer}
